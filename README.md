@@ -1,13 +1,13 @@
 <img src="banner.webp">
 
 ``` java
-System.out.println("Hi everyone, I am...");
+System.out.println("ho ho ho merry christmas");
 ```
 
 
 **Your IT partner**
 
-<img src="img.webp" width="330" align="right">
+<img src="img2.webp" width="330" align="right">
 
 <img src="name.png" width="300">
 
@@ -36,17 +36,16 @@ I build software, automate processes and explore new technologies.
 ---
 
 ``` python
-class Developer:
+class Santa:
     def __init__(self):
-        self.name = "Piotr"
-        self.country = "Poland"
-        self.github = "github.com/piotrszwedo"
-        self.editors = ["PhpStorm", "Visual Studio Code", "PyCharm", "IntelliJ"]
-        
-    def find_me(self, your_name):
-        print(f"👋 Hey {your_name}!")
-        print("🔗 LinkedIn → linkedin.com/in/piotrszwedo")
-        print("📧 Email    → piotrszwedo2007@gmail.com")
+        self.name = "Santa Claus"
+        self.country = "North Pole"
+        self.stack = ["Sleigh", "Reindeer", "Bag of Gifts", "Gingerbread"]
+
+    def deliver_wishes(self, your_name):
+        print(f"🎅 Ho, ho, ho {your_name}!")
+        print("🎄 Status   → Merry Christmas and zero bugs in production!")
+        print("🎁 Gift     → Clean code, fast builds, and a happy 2027!")
 
 ```
 ---
